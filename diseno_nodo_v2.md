@@ -69,6 +69,8 @@ Consecuencias [I]:
 
 El histórico empieza en abril, así que **todavía no hay un verano registrado**.
 
+> ⚠️ **Nota del 2026-12-20:** el verano 2026-27 tampoco sirve, al menos hasta que la estación se reinstale en el mástil nuevo. Desde el 28/11 estuvo en el suelo (la caja llegó a 46,9 °C) y desde el 06/12 está a la sombra de un árbol. Ver `calidad_de_datos.md` en el repo main antes de recalcular la máxima de la caja.
+
 | | Valor |
 |---|---|
 | Máxima creíble de la caja (DS18B20) | **40,0 °C** el 2026-09-27 (aire 34,9 °C). Otros días: 39,0 °C el 24/09 (aire 35,4 °C) y 36,5 °C el 29/10 |

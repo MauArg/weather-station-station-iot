@@ -10,6 +10,8 @@
 
 \## Estado actual en campo (actualizado 2026-07-31)
 
+> ⚠️ **2026-12-20 — la estación no está en su mástil.** El mástil de PVC se dobló hacia fines de noviembre y la estación quedó en el suelo (28/11 → 06/12), sin romperse. Desde el 06/12 funciona normal, pero a la sombra de un árbol. Mau ya consiguió un mástil mejor y falta mudarla. T y HR de ese período no son confiables: ver `../calidad_de_datos.md`.
+
 &#x20;
 
 \*\*Hardware en campo: PCB v2 (main + aux), con doble capa de barniz aislante aplicada.\*\* El prototipo de dos perfboards con cold solder joints ya no está en servicio, y el issue de I2C intermitente quedó cerrado — ver `../STATUS.md`.
@@ -107,7 +109,7 @@ Importa para interpretar la telemetría: el DHT22 de la caja quedó como monitor
 
 | Caja estanca | — | 190×140×70mm |
 
-| Mástil | PVC 3/4" marrón | — |
+| Mástil | PVC 3/4" marrón | Se dobló a fines de 2026-11 y la estación cayó. Hay uno nuevo, todavía sin montar (2026-12-20) |
 
 &#x20;
 
