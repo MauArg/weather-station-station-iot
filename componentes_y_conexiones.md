@@ -10,7 +10,9 @@
 
 \## Estado actual en campo (actualizado 2026-07-31)
 
-> ⚠️ **2026-12-20 — la estación no está en su mástil.** El mástil de PVC se dobló hacia fines de noviembre y la estación quedó en el suelo (28/11 → 06/12), sin romperse. Desde el 06/12 funciona normal, pero a la sombra de un árbol. Mau ya consiguió un mástil mejor y falta mudarla. T y HR de ese período no son confiables: ver `../calidad_de_datos.md`.
+> ✅ **2026-12-25 — reinstalada en el mástil nuevo**, con el cableado a los sensores rehecho. Detalle y pendientes en `../STATUS.md`. Lo que sigue es historia.
+>
+> **2026-12-20 — la estación no está en su mástil.** El mástil de PVC se dobló hacia fines de noviembre y la estación quedó en el suelo (28/11 → 06/12), sin romperse. Desde el 06/12 funciona normal, pero a la sombra de un árbol. Mau ya consiguió un mástil mejor y falta mudarla. T y HR de ese período no son confiables: ver `../calidad_de_datos.md`.
 
 &#x20;
 
@@ -109,7 +111,7 @@ Importa para interpretar la telemetría: el DHT22 de la caja quedó como monitor
 
 | Caja estanca | — | 190×140×70mm |
 
-| Mástil | PVC 3/4" marrón | Se dobló a fines de 2026-11 y la estación cayó. Hay uno nuevo, todavía sin montar (2026-12-20) |
+| Mástil | PVC 3/4" marrón | Se dobló a fines de 2026-11 y la estación cayó. El nuevo se montó el 2026-12-25; falta anotar material y altura |
 
 &#x20;
 
