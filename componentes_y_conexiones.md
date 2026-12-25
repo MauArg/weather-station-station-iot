@@ -169,7 +169,20 @@ Importa para interpretar la telemetría: el DHT22 de la caja quedó como monitor
 
 \- \*\*Motivo:\*\* pull-ups internos del ESP32-C3 insuficientes para la capacitancia del cable UTP de \~1.5m al plato exterior
 
-\### Dispositivos I2C
+\### Cable a la Stevenson (desde el 2026-12-25)
+
+Reemplaza al UTP y a la bornera. Siliconado de 4×22 AWG con malla textil y conectores **GX12-4**. Los colores verde y verde/blanco de arriba eran los del UTP.
+
+| Pin GX12 | Señal | Color |
+|---|---|---|
+| 1 | GND_A (conmutado por Rail A) | negro |
+| 2 | VCC (3,3 V) | rojo |
+| 3 | SDA | verde |
+| 4 | SCL | azul |
+
+Dentro de la Stevenson, el SHT31 y el BMP180 se conectan cada uno por un **JST de 4 pines**, así que se cambian sin desoldar. ⚠️ **Los dos JST tienen distinto orden de cables y no son intercambiables**: están etiquetados, respetar la etiqueta.
+
+### Dispositivos I2C
 
 &#x20;
 
