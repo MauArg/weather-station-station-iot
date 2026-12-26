@@ -432,7 +432,7 @@ Se prescinde del módulo completo. Solo se usa la placa sensora conectada direct
 
 | Header inter-board | 10–21 | 26 | Macho 1×12, borde inferior |
 
-⚠️ **El conector JST solar tiene los colores invertidos: rojo es negativo y negro es positivo.** No guiarse por el color: medir con el tester y comparar contra la serigrafía de la placa. El 2026-12-25 el panel quedó conectado al revés por esto, y la batería se descargó por el panel hasta el día siguiente.
+⚠️ **El conector JST solar tiene cables amarillo y negro, con los colores invertidos: amarillo es negativo y negro es positivo.** No guiarse por el color: medir con el tester y comparar contra la serigrafía de la placa. El 2026-12-25 el panel quedó conectado al revés por esto, y la batería se descargó por el panel hasta el día siguiente.
 
 
 &#x20;
